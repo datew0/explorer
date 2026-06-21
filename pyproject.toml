@@ -1,0 +1,20 @@
+[project]
+name = "explorer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "clang==20.1.2",
+    "fastapi>=0.136.0",
+    "pydantic-settings>=2.14.0",
+    "uvicorn>=0.46.0",
+]
+
+[tool.uv]
+package = true
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]
